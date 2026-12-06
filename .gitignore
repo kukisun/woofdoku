@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+android/app/build/
+android/.gradle/
+android/local.properties
+android/keystore.properties
+release/
+*.jks
+*.keystore
+KEYSTORE_BACKUP.txt
